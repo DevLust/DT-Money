@@ -1,0 +1,16 @@
+{
+  "name": "dt-money",
+  "private": true,
+  "scripts": {
+    "backend:install": "npm install --prefix backend",
+    "backend:dev": "npm run dev --prefix backend",
+    "backend:migrate": "npm run migration:run --prefix backend",
+    "frontend:install": "npm install --prefix frontend",
+    "frontend:start": "npm run start --prefix frontend",
+    "frontend:web": "npm run web --prefix frontend",
+    "frontend:android": "npm run android --prefix frontend",
+    "install:all": "npm run backend:install && npm run frontend:install",
+    "db:api": "npm run migration:run --prefix backend",
+    "db:target": "node database/init-target-db.cjs"
+  }
+}
